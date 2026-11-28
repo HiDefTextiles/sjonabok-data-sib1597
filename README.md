@@ -15,3 +15,5 @@ make gallery-data BOOKS_DIR=/path/to/sjonabok-data-sib1597/patterns/books
 Sjonabok still supplies the gallery’s shared catalogue and its other pattern collections. Each chart also works directly with its `convert_to_png.py` tool.
 
 [Browse the motif gallery](https://hideftextiles.github.io/sjonabok-data-sib1597/).
+
+[Browse source images and licence information](images/README.md).
