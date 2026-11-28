@@ -17,3 +17,5 @@ Sjonabok still supplies the gallery’s shared catalogue and its other pattern c
 [Browse the motif gallery](https://hideftextiles.github.io/sjonabok-data-sib1597/).
 
 [Browse source images and licence information](images/README.md).
+
+[Browse the Met catalogue metadata and references](metadata/README.md).

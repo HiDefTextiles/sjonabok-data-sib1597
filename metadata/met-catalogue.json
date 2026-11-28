@@ -1,0 +1,60 @@
+{
+  "object_id": 357195,
+  "source_url": "https://www.metmuseum.org/art/collection/search/357195",
+  "retrieved_on": "2026-11-28",
+  "overview": {
+    "leaf_count": 39,
+    "expected_leaves": 40,
+    "numbered_plates": 35,
+    "notes": [
+      "The Met follows Lotz in identifying this as the second edition. Both editions appeared in 1597. The first had eight pages with squared ruling.",
+      "The Met describes the book as the first German pattern book made with copper plates. It contains designs for weaving, embroidery and cut linen.",
+      "The Met connects the illustrated title to Jobin’s woodcut and records debate about the CM monogram and the title design.",
+      "The final page of the poem is missing and was supplied from the Berlin copy. The volume is bound in white vellum."
+    ]
+  },
+  "provenance": [
+    "Vendor: E. Weyhe , 710 Lexington Ave, NY"
+  ],
+  "exhibition_history": [
+    "New York. The Metropolitan Museum of Art. \"Fashion and Virtue: Textile Patterns and the Print Revolution, 1520–1620,\" October 20, 2015–January 10, 2016."
+  ],
+  "catalogue_raisonne": [
+    "Lotz 32b, S.K.B. 1494."
+  ],
+  "references": [
+    {
+      "author": "Staatliche Museen zu Berlin",
+      "title": "Katalog der Ornamentstich-sammlung der Staatlichen Kunstbibliothek Berlin",
+      "year": 1939,
+      "catalogue_number": "1494",
+      "citation_as_listed": "Staatliche Museen zu Berlin Katalog der Ornamentstich-sammlung der Staatlichen Kunstbibliothek Berlin. Berlin and Leipzig, 1939, cat. no. 1494."
+    },
+    {
+      "author": "Arthur Lotz",
+      "title": "Bibliographie der Modelbücher",
+      "year": 1963,
+      "catalogue_number": "32b",
+      "citation_as_listed": "Arthur Lotz Bibliographie der Modelbücher Beschreibendes Verzeichnis der Stick und Spitzenmusterbücher des 16. und 17. Jahrhunderts. Stuttgart and London, 1963, cat. no. 32b."
+    }
+  ],
+  "related_publications": [
+    {
+      "title": "Fashion & Virtue: Textile Patterns and the Print Revolution, 1520–1620",
+      "author": "Femke Speelberg",
+      "year": 2015,
+      "publisher": "The Metropolitan Museum of Art",
+      "type": "Metropolitan Museum of Art Bulletin",
+      "url": "https://www.metmuseum.org/met-publications/fashion-and-virtue-textile-patterns-and-the-print-revolution-1520-1620",
+      "relation": "Publication associated with the exhibition listed for this object"
+    }
+  ],
+  "related_exhibitions": [
+    {
+      "title": "Fashion & Virtue: Textile Patterns and the Print Revolution, 1520–1620",
+      "start_date": "2015-10-20",
+      "end_date": "2016-01-10",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2015/fashion-and-virtue"
+    }
+  ]
+}
