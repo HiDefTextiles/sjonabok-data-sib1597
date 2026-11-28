@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-sib1597",
+  "source_url": "https://www.metmuseum.org/art/collection/search/357195",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "title": "Schön Neues Modelbuch",
+    "accessionNumber": "20.16(1-43)",
+    "objectDate": "1597",
+    "medium": "Etching",
+    "dimensions": "Overall: 6 1/8 x 7 13/16 in. (15.5 x 19.8 cm)",
+    "creditLine": "Rogers Fund, 1920",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "constituents": [
+      {
+        "constituentID": 87513,
+        "role": "Designer",
+        "name": "Johann Sibmacher",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500077778",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q74965",
+        "gender": ""
+      },
+      {
+        "constituentID": 104729,
+        "role": "Publisher",
+        "name": "Balthasar Caymox",
+        "constituentULAN_URL": "(not assigned)",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q43305235",
+        "gender": ""
+      }
+    ],
+    "isPublicDomain": true
+  },
+  "overview": {
+    "leaf_count": 39,
+    "expected_leaves": 40,
+    "numbered_plates": 35,
+    "notes": [
+      "The Met follows Lotz in identifying this as the second edition. Both editions appeared in 1597. The first had eight pages with squared ruling.",
+      "The Met describes the book as the first German pattern book made with copper plates. It contains designs for weaving, embroidery and cut linen.",
+      "The Met connects the illustrated title to Jobin’s woodcut and records debate about the CM monogram and the title design.",
+      "The final page of the poem is missing and was supplied from the Berlin copy. The volume is bound in white vellum."
+    ]
+  },
+  "provenance": [
+    "Vendor: E. Weyhe , 710 Lexington Ave, NY"
+  ],
+  "exhibition_history": [
+    "New York. The Metropolitan Museum of Art. \"Fashion and Virtue: Textile Patterns and the Print Revolution, 1520–1620,\" October 20, 2015–January 10, 2016."
+  ],
+  "catalogue_raisonne": [
+    "Lotz 32b, S.K.B. 1494."
+  ],
+  "references": [
+    {
+      "author": "Staatliche Museen zu Berlin",
+      "title": "Katalog der Ornamentstich-sammlung der Staatlichen Kunstbibliothek Berlin",
+      "year": 1939,
+      "catalogue_number": "1494",
+      "citation_as_listed": "Staatliche Museen zu Berlin Katalog der Ornamentstich-sammlung der Staatlichen Kunstbibliothek Berlin. Berlin and Leipzig, 1939, cat. no. 1494."
+    },
+    {
+      "author": "Arthur Lotz",
+      "title": "Bibliographie der Modelbücher",
+      "year": 1963,
+      "catalogue_number": "32b",
+      "citation_as_listed": "Arthur Lotz Bibliographie der Modelbücher Beschreibendes Verzeichnis der Stick und Spitzenmusterbücher des 16. und 17. Jahrhunderts. Stuttgart and London, 1963, cat. no. 32b."
+    }
+  ],
+  "linked_records": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/357195",
+      "role": "Museum object record",
+      "object_id": 357195
+    }
+  ],
+  "access_notes": [],
+  "related_publications": [
+    {
+      "title": "Fashion & Virtue: Textile Patterns and the Print Revolution, 1520–1620",
+      "author": "Femke Speelberg",
+      "year": 2015,
+      "publisher": "The Metropolitan Museum of Art",
+      "type": "Metropolitan Museum of Art Bulletin",
+      "url": "https://www.metmuseum.org/met-publications/fashion-and-virtue-textile-patterns-and-the-print-revolution-1520-1620",
+      "relation": "Publication associated with the exhibition listed for this object"
+    }
+  ],
+  "related_exhibitions": [
+    {
+      "title": "Fashion & Virtue: Textile Patterns and the Print Revolution, 1520–1620",
+      "start_date": "2015-10-20",
+      "end_date": "2016-01-10",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2015/fashion-and-virtue"
+    }
+  ],
+  "dataset_catalogue": {
+    "code": "sib1597",
+    "title": "Schön Neues Modelbuch",
+    "author": "Johann Sibmacher (active 1590–1611)",
+    "publisher": "Balthasar Caymox",
+    "place": "Nuremberg",
+    "country": "Germany",
+    "year": "1597",
+    "year_note": "second edition of 1597 per Lotz; first German pattern book etched in copper",
+    "kind": "printed pattern book (etching)",
+    "holder": "The Metropolitan Museum of Art",
+    "holder_place": "New York",
+    "accession": "20.16(1-43)",
+    "record_url": "https://www.metmuseum.org/art/collection/search/357195",
+    "rights": "Public domain (Met Open Access)",
+    "rights_source": "Met record: 'Public Domain'; Met Open Access: public domain images free for any use",
+    "images": "DP363461-DP363508",
+    "chart_plates": "1-27",
+    "notes": "35 plates; designs for weaving, embroidery and cut-linen (Met). Plates 28-35 are cut-work/reticella, not counted charts. Rogers Fund, 1920.",
+    "lat": "49.4539",
+    "lon": "11.0775",
+    "status": "partly digitised (35 charts)",
+    "first_edition": "1597",
+    "copied_from": "jobin1600",
+    "copied_note": "Met: engraved title based on Jobin's woodcut title (Strasbourg)."
+  },
+  "section_status": {
+    "provenance": "recorded",
+    "exhibition_history": "recorded",
+    "catalogue_raisonne": "recorded",
+    "references": "recorded"
+  }
+}
