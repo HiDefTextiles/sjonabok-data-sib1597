@@ -65,6 +65,20 @@
       "year": 1963,
       "catalogue_number": "32b",
       "citation_as_listed": "Arthur Lotz Bibliographie der Modelbücher Beschreibendes Verzeichnis der Stick und Spitzenmusterbücher des 16. und 17. Jahrhunderts. Stuttgart and London, 1963, cat. no. 32b."
+    },
+    {
+      "title": "Design Elements of Renaissance Embroidery, vol. 1",
+      "url": "https://archive.org/details/CEPRDesignElements2016",
+      "year": 2016,
+      "role": "secondary chart reference",
+      "scope": "Selected Siebmacher charts. The bibliography lists 1597 witnesses and a later facsimile."
+    },
+    {
+      "title": "Early Modern Embroidery and Lace Pattern Books: 2017 Index",
+      "url": "https://archive.org/details/Hough2017EarlyModernCEPR",
+      "year": 2017,
+      "role": "bibliographic index",
+      "scope": "Bibliographic index for identifying editions and scan witnesses."
     }
   ],
   "linked_records": [
