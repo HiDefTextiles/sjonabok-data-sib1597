@@ -31,3 +31,9 @@ The gallery shows aligned excerpts. Each TXT download contains the full
 historical draft grid. The plate index also records visually confirmed motifs
 with a historical scan and a grid still to prepare. A visual scan match does
 not establish which copy the CEPR editors consulted.
+
+For plate 10, run `python sjonabok/books/woodcut.py DP363482.jpg output`
+on the Met original. The draft grid takes every second row and column of
+`DP363482_b2.txt`, starting at zero-based row 1 and column 1. The comparison
+uses the crop and placement recorded in the ledger. The wider border still
+needs a grid fit that follows the scan's local distortion.
