@@ -28,4 +28,6 @@ attribution. CEPR uses a shared creator label across editions. The
 [comparison ledger](books/comparisons.csv) links visually checked excerpts
 to the Met’s 1597 scans and records each crop, rotation, and cell agreement.
 The gallery shows aligned excerpts. Each TXT download contains the full
-historical draft grid.
+historical draft grid. The plate index also records visually confirmed motifs
+with a historical scan and a grid still to prepare. A visual scan match does
+not establish which copy the CEPR editors consulted.
