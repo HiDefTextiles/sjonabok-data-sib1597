@@ -37,3 +37,11 @@ on the Met original. The draft grid takes every second row and column of
 `DP363482_b2.txt`, starting at zero-based row 1 and column 1. The comparison
 uses the crop and placement recorded in the ledger. The wider border still
 needs a grid fit that follows the scan's local distortion.
+
+The plate index records gray cell fills found in the CEPR PDF for the
+18 plates with a Sibmacher attribution. The audit is plate-wide because
+some plates include charts from several creators. The RGB values describe
+how CEPR rendered the cells. Their meaning in the historical pattern still
+needs to be checked against the source. Existing gallery comparisons use
+binary grids. Gray cell fills should be kept as separate values when
+preparing new reference grids.
