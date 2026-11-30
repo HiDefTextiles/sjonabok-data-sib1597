@@ -80,6 +80,39 @@
       "year": 2017,
       "role": "bibliographic index",
       "scope": "Bibliographic index for identifying editions and scan witnesses."
+    },
+    {
+      "title": "Hans Sibmacher’s Stick- und Spitzen-Musterbuch (Vienna)",
+      "year": 1877,
+      "source_type": "Facsimile",
+      "role": "secondary source",
+      "scope": "35 plates reproduced from the 1597 edition.",
+      "url": "https://www.antiquepatternlibrary.org/html/warm/B-YS049.htm"
+    },
+    {
+      "title": "Hans Sibmacher’s Stick- und Spitzen-Musterbuch (Bavarian State Library copy)",
+      "year": 1877,
+      "source_type": "Facsimile",
+      "role": "secondary source",
+      "scope": "Alternate scan of the same Vienna facsimile.",
+      "url": "https://archive.org/details/sibemacher15971877hansbsb"
+    },
+    {
+      "title": "Joh. Sibmacher’s Stick- und Spitzen-Musterbuch (Berlin)",
+      "year": 1885,
+      "source_type": "Facsimile",
+      "role": "secondary source",
+      "scope": "Later reproduction of 35 plates from the 1597 edition.",
+      "url": "https://archive.org/details/siebmacher15971885johclark"
+    },
+    {
+      "title": "Needlework Patterns from Renaissance Germany",
+      "year": 1999,
+      "source_type": "Chart reconstruction",
+      "role": "secondary source",
+      "scope": "Kathryn Newall’s recharting of the 1597 edition. Link is a bibliographic citation. Full online copy unverified.",
+      "author": "Kathryn Newall",
+      "url": "https://wcob.lochac.sca.org/files/Newsletters/wcob_newsletter_5_Midwinter_99.pdf#page=5"
     }
   ],
   "linked_records": [
