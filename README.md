@@ -19,3 +19,13 @@ Sjonabok still supplies the gallery’s shared catalogue and its other pattern c
 [Browse source images and licence information](images/README.md).
 
 [Browse the Met catalogue metadata and references](metadata/README.md).
+
+## CEPR reconstruction comparisons
+
+The [CEPR plate index](books/cepr-plate-index.csv) lists the plates in
+volume 1 of *Design Elements of Renaissance Embroidery* with a Sibmacher
+attribution. CEPR uses a shared creator label across editions. The
+[comparison ledger](books/comparisons.csv) links visually checked excerpts
+to the Met’s 1597 scans and records each crop, rotation, and cell agreement.
+The gallery shows aligned excerpts. Each TXT download contains the full
+historical draft grid.
