@@ -45,3 +45,7 @@ how CEPR rendered the cells. Their meaning in the historical pattern still
 needs to be checked against the source. Existing gallery comparisons use
 binary grids. Gray cell fills should be kept as separate values when
 preparing new reference grids.
+
+## Facsimile plate concordance
+
+The [plate mapping](books/facsimile-plate-map.csv) links visually corresponding pages in later facsimiles and a surviving original copy. PDF pages are one-based. Plate sequence counts pattern plates in scan order, excluding front matter. The matched copy is a comparison witness. The publisher’s source copy is unverified. Each mapped plate can contain several motifs.
