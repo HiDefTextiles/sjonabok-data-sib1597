@@ -9,12 +9,12 @@ This snapshot contains 35 text grids extracted from [Sjonabok at 95e1da9a465e](h
 From the Sjonabok code checkout, build the gallery using this dataset’s grids.
 
 ```sh
-make gallery-data BOOKS_DIR=/path/to/sjonabok-data-sib1597/patterns/books
+make gallery-data BOOKS_DIR=/path/to/data-sib1597/patterns/books
 ```
 
 Sjonabok still supplies the gallery’s shared catalogue and its other pattern collections. Each chart also works directly with its `convert_to_png.py` tool.
 
-[Browse the motif gallery](https://sjonabok.github.io/sjonabok-data-sib1597/).
+[Browse the motif gallery](https://sjonabok.github.io/data-sib1597/).
 
 [Browse source images and licence information](images/README.md).
 
@@ -50,4 +50,4 @@ preparing new reference grids.
 
 The [plate mapping](books/facsimile-plate-map.csv) links visually corresponding pages in later facsimiles and a surviving original copy. PDF pages are one-based. Plate sequence counts pattern plates in scan order, excluding front matter. The matched copy is a comparison witness. The publisher’s source copy is unverified. Each mapped plate can contain several motifs.
 
-The [plate versions gallery](https://sjonabok.github.io/sjonabok-data-sib1597/plate-versions.html) groups draft TXT grids by original plate and sorts the versions by publication year. The woodcut reader processed each historical PDF page independently. See the [version ledger](books/plate-versions.csv) for the corresponding source page and review status. The draft grids need visual review before cell-by-cell comparison.
+The [plate versions gallery](https://sjonabok.github.io/data-sib1597/plate-versions.html) groups draft TXT grids by original plate and sorts the versions by publication year. The woodcut reader processed each historical PDF page independently. See the [version ledger](books/plate-versions.csv) for the corresponding source page and review status. The draft grids need visual review before cell-by-cell comparison.
