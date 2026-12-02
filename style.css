@@ -57,7 +57,10 @@ input[name="chart-filter"]:focus-visible + label { outline: 2px solid var(--blue
   .comparison figcaption { padding: .35rem; font-size: .875rem; }
 }
 .difference-key { margin: .45rem .75rem; font-size: .8rem; }
-.difference-key span { display: inline-block; margin-right: .65rem; }
+.difference-key span {
+  display: inline-block;
+  margin-right: .65rem;
+}
 .difference-key span::before {
   display: inline-block;
   content: "";
@@ -102,3 +105,15 @@ nav + h2 { margin-top: 1.5rem; }
   margin-top: .25rem;
   font-size: .85rem;
 }
+
+.shape-score {
+  display: inline-block;
+  margin: .45rem .75rem;
+  padding: .2rem .55rem;
+  border-radius: .25rem;
+  font-weight: 600;
+}
+
+.shape-score.very-high { background: #2dd2c0; color: var(--ink); }
+.shape-score.likely { background: #fac55b; color: var(--ink); }
+.shape-score.fair { background: #d61f69; color: var(--paper); }
