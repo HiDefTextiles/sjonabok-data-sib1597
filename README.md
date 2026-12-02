@@ -2,7 +2,7 @@
 
 Digitised counted charts from Johann Sibmacher’s 1597 edition held by The Metropolitan Museum of Art, accession 20.16(1-43). The Met marks the source as [public domain](https://www.metmuseum.org/art/collection/search/357195).
 
-This snapshot contains 35 text grids extracted from [Sjonabok at 95e1da9a465e](https://github.com/HiDefTextiles/Sjonabok/tree/95e1da9a465e922baab56e9cf1b975b8845d2edd). The CSV files preserve the source record, scan URLs, chart readings, review statuses, symbols and corrections recorded upstream. See the charts CSV for entries that still need review. The catalogue describes this edition as partly digitised.
+This snapshot contains 35 text grids extracted from [Sjonabok at 95e1da9a465e](https://github.com/sjonabok/Sjonabok/tree/95e1da9a465e922baab56e9cf1b975b8845d2edd). The CSV files preserve the source record, scan URLs, chart readings, review statuses, symbols and corrections recorded upstream. See the charts CSV for entries that still need review. The catalogue describes this edition as partly digitised.
 
 ## Use with Sjonabok
 
@@ -14,7 +14,7 @@ make gallery-data BOOKS_DIR=/path/to/sjonabok-data-sib1597/patterns/books
 
 Sjonabok still supplies the gallery’s shared catalogue and its other pattern collections. Each chart also works directly with its `convert_to_png.py` tool.
 
-[Browse the motif gallery](https://hideftextiles.github.io/sjonabok-data-sib1597/).
+[Browse the motif gallery](https://sjonabok.github.io/sjonabok-data-sib1597/).
 
 [Browse source images and licence information](images/README.md).
 
@@ -50,4 +50,4 @@ preparing new reference grids.
 
 The [plate mapping](books/facsimile-plate-map.csv) links visually corresponding pages in later facsimiles and a surviving original copy. PDF pages are one-based. Plate sequence counts pattern plates in scan order, excluding front matter. The matched copy is a comparison witness. The publisher’s source copy is unverified. Each mapped plate can contain several motifs.
 
-The [plate versions gallery](https://hideftextiles.github.io/sjonabok-data-sib1597/plate-versions.html) groups draft TXT grids by original plate and sorts the versions by publication year. The woodcut reader processed each historical PDF page independently. See the [version ledger](books/plate-versions.csv) for the corresponding source page and review status. The draft grids need visual review before cell-by-cell comparison.
+The [plate versions gallery](https://sjonabok.github.io/sjonabok-data-sib1597/plate-versions.html) groups draft TXT grids by original plate and sorts the versions by publication year. The woodcut reader processed each historical PDF page independently. See the [version ledger](books/plate-versions.csv) for the corresponding source page and review status. The draft grids need visual review before cell-by-cell comparison.
