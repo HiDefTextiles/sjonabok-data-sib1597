@@ -2,7 +2,7 @@
 
 Digitised counted charts from Johann Sibmacher’s 1597 edition held by The Metropolitan Museum of Art, accession 20.16(1-43). The Met marks the source as [public domain](https://www.metmuseum.org/art/collection/search/357195).
 
-This snapshot contains 35 text grids extracted from [Sjonabok at 95e1da9a465e](https://github.com/sjonabok/Sjonabok/tree/95e1da9a465e922baab56e9cf1b975b8845d2edd). The CSV files preserve the source record, scan URLs, chart readings, review statuses, symbols and corrections recorded upstream. See the charts CSV for entries that still need review. The catalogue describes this edition as partly digitised.
+This snapshot contains 35 text grids extracted from [Sjonabok at 95e1da9a465e](https://github.com/sjonabok/digitiser/tree/95e1da9a465e922baab56e9cf1b975b8845d2edd). The CSV files preserve the source record, scan URLs, chart readings, review statuses, symbols and corrections recorded upstream. See the charts CSV for entries that still need review. The catalogue describes this edition as partly digitised.
 
 ## Use with Sjonabok
 
