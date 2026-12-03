@@ -51,3 +51,14 @@ preparing new reference grids.
 The [plate mapping](books/facsimile-plate-map.csv) links visually corresponding pages in later facsimiles and a surviving original copy. PDF pages are one-based. Plate sequence counts pattern plates in scan order, excluding front matter. The matched copy is a comparison witness. The publisher’s source copy is unverified. Each mapped plate can contain several motifs.
 
 The [plate versions gallery](https://sjonabok.github.io/data-sib1597/plate-versions.html) groups draft TXT grids by original plate and sorts the versions by publication year. The woodcut reader processed each historical PDF page independently. See the [version ledger](books/plate-versions.csv) for the corresponding source page and review status. The draft grids need visual review before cell-by-cell comparison.
+
+## Licence
+
+The grids, previews and metadata in this repository are released under the
+[Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE).
+Credit: *Helga Ingimundardóttir, Háskóli Íslands (HiDef Textiles)*, and name the
+source shown above.
+
+The source manuscript or book is in the public domain. Photographs and scans of it
+are not covered by this licence: they keep the terms of the institution that holds
+them, as stated above.
