@@ -1,8 +1,11 @@
 name: Deploy motif gallery
 
+# The gallery is served from the docs branch, so only a push to docs
+# changes the site. Pushes to main used to redeploy the same docs and,
+# when 50 repos merged at once, failed on a GitHub artifact race.
 on:
   push:
-    branches: [main, docs]
+    branches: [docs]
   workflow_dispatch:
 
 permissions:
@@ -15,11 +18,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -29,5 +29,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - uses: actions/deploy-pages@v4
         id: deployment
